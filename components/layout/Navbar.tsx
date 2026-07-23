@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { Menu, X, CreditCard } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import Container from "./Container";
+import Image from "next/image";
 
 const navLinks = [
   {
@@ -38,26 +39,21 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white backdrop-blur">
       <Container>
-        <div className="flex h-20 items-center justify-between">
+        <div className="flex h-28 items-center justify-between">
           {/* Logo */}
 
           <Link
             href="/"
             className="flex items-center gap-3"
           >
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-900 text-white">
-              <CreditCard size={24} />
-            </div>
-
-            <div>
-              <h1 className="text-xl font-bold text-blue-900">
-                PAN Portal
-              </h1>
-
-              <p className="text-xs text-blue-900">
-                Apply PAN Card Online
-              </p>
-            </div>
+<Image
+  src="/images/ambika-logo.png"
+  alt="Ambika Communications"
+  width={350}
+  height={120}
+  priority
+  className="w-[300px] h-auto"
+/>
           </Link>
 
           {/* Desktop Menu */}

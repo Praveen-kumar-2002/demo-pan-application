@@ -163,7 +163,7 @@ export default function Footer() {
                 />
 
                 <span className="text-blue-900">
-                  +91 9876543210
+                  +91 9492398011
                 </span>
 
               </div>
@@ -189,7 +189,7 @@ export default function Footer() {
                 />
 
                 <span className="text-blue-900">
-                  Surat, Gujarat, India
+                  Eluru, Andhra Pradesh, India
                 </span>
 
               </div>
